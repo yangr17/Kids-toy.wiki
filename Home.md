@@ -1,17 +1,25 @@
 # Kids toy
 # Project report
 
-## 
-In this project, I simulate a smoke alarm which can detect the concentration of the smoke in environment. Gas sensor heated up and ready to detect the gas in the air. The MQ2 gas sensor keep tracking the ppm of smoke in the air and send back the data to the Arduino board. If the smoke concentration in the environment is larger than 300 ppm, the Arduino processor will active the buzzer to make a alarm.
+## project description
+In the kid's toy project, I build a 
 
 
 ## Components Required:
-* Arduino R3 board 
-* MQ2 gas sensor
-* 220 ohm resistor
-* passive buzzer
-* Breadboard
+
+* Arduino R3 board * 1
+* Breadboard * 2
+* Passive buzzer * 1
+* 330-ohm resistor * 3
+* 10k Potentiometer * 4
+<img width="97" alt="image" src="https://user-images.githubusercontent.com/98713408/168375133-b6ef0ed3-5f6c-44d0-8605-8b5900782720.png">
+
+* Ultrasonic sensor * 1
+* Breadboard * 1
 * Jumper wires
+* LED * 3
+* LCD * 1
+
 
 ## Circuit
 Here is the breadboard layout. 
