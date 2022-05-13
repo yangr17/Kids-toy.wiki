@@ -1,5 +1,5 @@
 # Kids toy Project report
-Rui yang
+By Rui Yang
 ## project description
 In the kid's toy project, I build a simulation of an open lock game. The player needs to open all three locks of the safe box to win the game. The player needs to find the right position to unlock the box for three different locks respectively. When play is close to the right position, there will be a LED light up to remind the player. There also an ultrasonic distance to check if player's motion is too large. If player touch the alarm, the buzzer will make the noise and game is over.
 
@@ -32,6 +32,11 @@ In the kid's toy project, I build a simulation of an open lock game. The player 
 
 * LCD * 1
 <img width="208" alt="image" src="https://user-images.githubusercontent.com/98713408/168375544-8ed4781b-cfd8-4686-991b-8cf58eb62ef8.png">
+
+## Component set up
+I use the ultrasonic sensor to detect the player. During the process, the ultrasonic sensor emits a sonic wave to the front, when the sonic wave touches an object, it will be reflected back to the sensor and be received by the sensor. By calculating the time of emitting and reflecting, the ultrasonic sensor can detect the distance of the object. When there is no object in front of the sensor, the ultrasonic sensor will get a very large value which means the path is safe. When the ultrasonic sensor shows the value is keeping decreasing, that indicates the encounter with the object, and it is approaching the sensor.
+Here are the details of code:
+<img width="504" alt="image" src="https://user-images.githubusercontent.com/98713408/168391439-55c59629-3ee7-4388-a008-ee754f1e41b6.png">
 
 
 ## Circuit
