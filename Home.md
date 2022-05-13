@@ -35,7 +35,7 @@ In the kid's toy project, I build a simulation of an open lock game. The player 
 
 ## Component set up
 I use the ultrasonic sensor to detect the player. During the process, the ultrasonic sensor emits a sonic wave to the front, when the sonic wave touches an object, it will be reflected back to the sensor and be received by the sensor. By calculating the time of emitting and reflecting, the ultrasonic sensor can detect the distance of the object. When there is no object in front of the sensor, the ultrasonic sensor will get a very large value which means the path is safe. When the ultrasonic sensor shows the value is keeping decreasing, that indicates the encounter with the object, and it is approaching the sensor.
-Here are the details of code:
+#Here are the details of ultrasonic sensor code:
 <img width="504" alt="image" src="https://user-images.githubusercontent.com/98713408/168391439-55c59629-3ee7-4388-a008-ee754f1e41b6.png">
 
 
