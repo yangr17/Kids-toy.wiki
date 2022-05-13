@@ -1,5 +1,4 @@
-# Kids toy
-# Project report
+# Kids toy Project report
 
 ## project description
 In the kid's toy project, I build a 
@@ -8,17 +7,31 @@ In the kid's toy project, I build a
 ## Components Required:
 
 * Arduino R3 board * 1
+<img width="242" alt="image" src="https://user-images.githubusercontent.com/98713408/168375360-67dcc08b-d7b6-4c2c-90bc-1ab6119f0f8b.png">
+
 * Breadboard * 2
+<img width="334" alt="image" src="https://user-images.githubusercontent.com/98713408/168375382-89baba8e-bf8a-42bf-aad5-6975684b09d1.png">
+
 * Passive buzzer * 1
+<img width="161" alt="image" src="https://user-images.githubusercontent.com/98713408/168375410-1284e928-21be-4af3-a1ae-2cb84ff74011.png">
+
 * 330-ohm resistor * 3
+<img width="143" alt="image" src="https://user-images.githubusercontent.com/98713408/168375435-437c9cf2-3712-410e-9078-7d385cf707b3.png">
+
 * 10k Potentiometer * 4
 <img width="97" alt="image" src="https://user-images.githubusercontent.com/98713408/168375133-b6ef0ed3-5f6c-44d0-8605-8b5900782720.png">
 
 * Ultrasonic sensor * 1
-* Breadboard * 1
+<img width="338" alt="image" src="https://user-images.githubusercontent.com/98713408/168375942-3d49f6b3-e565-4db6-abe6-74d1ce8e996e.png">
+
 * Jumper wires
+<img width="254" alt="image" src="https://user-images.githubusercontent.com/98713408/168375476-c4c60e10-4b8b-4824-8db7-1b7f39b84284.png">
+
 * LED * 3
+<img width="316" alt="image" src="https://user-images.githubusercontent.com/98713408/168375825-a86e2b2c-5557-4f5b-bb22-13cc2d11094f.png">
+
 * LCD * 1
+<img width="208" alt="image" src="https://user-images.githubusercontent.com/98713408/168375544-8ed4781b-cfd8-4686-991b-8cf58eb62ef8.png">
 
 
 ## Circuit
