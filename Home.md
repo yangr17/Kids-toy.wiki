@@ -1,7 +1,7 @@
 # Kids toy Project report
-
+Rui yang
 ## project description
-In the kid's toy project, I build a simulation of an open lock game. The player needs to open all three locks of the safe box to win the game. The player needs to find the right position to unlock the box for three different locks respectively. 
+In the kid's toy project, I build a simulation of an open lock game. The player needs to open all three locks of the safe box to win the game. The player needs to find the right position to unlock the box for three different locks respectively. When play is close to the right position, there will be a LED light up to remind the player. There also an ultrasonic distance to check if player's motion is too large. If player touch the alarm, the buzzer will make the noise and game is over.
 
 
 ## Components Required:
