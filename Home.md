@@ -1,7 +1,7 @@
 # Kids toy Project report
 
 ## project description
-In the kid's toy project, I build a 
+In the kid's toy project, I build a simulation of an open lock game. The player needs to open all three locks of the safe box to win the game. The player needs to find the right position to unlock the box for three different locks respectively. 
 
 
 ## Components Required:
