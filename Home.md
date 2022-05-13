@@ -36,3 +36,4 @@ In the kid's toy project, I build a
 
 ## Circuit
 Here is the breadboard layout. 
+<img width="843" alt="image" src="https://user-images.githubusercontent.com/98713408/168389406-4af3bc26-f213-4d21-a0d9-e70863b5b3da.png">
